@@ -1,1 +1,1 @@
-📍 Weather in Lahore: Fog | 🌡 Temp: 11.99°C
+📍 Weather in Lahore: Fog | 🌡 Temp: 10.99°C
