@@ -1,1 +1,1 @@
-📍 Weather in Lahore: Haze | 🌡 Temp: 17.99°C
+📍 Weather in Lahore: Mist | 🌡 Temp: 10.99°C
