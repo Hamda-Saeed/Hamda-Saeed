@@ -1,1 +1,1 @@
-📍 Weather in Lahore: Clouds | 🌡 Temp: 14.57°C
+📍 Weather in Lahore: Clouds | 🌡 Temp: 12.91°C
