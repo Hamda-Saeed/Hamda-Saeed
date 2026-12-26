@@ -1,1 +1,1 @@
-📍 Weather in Lahore: Thunderstorm | 🌡 Temp: 11.99°C
+📍 Weather in Lahore: Fog | 🌡 Temp: 13.99°C
